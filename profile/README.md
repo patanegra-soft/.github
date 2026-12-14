@@ -20,6 +20,22 @@ done
 
 Add each clone to `addons_path`, update the Apps list and install **Chatboo**. Details in its [Getting started](https://github.com/patanegra-soft/pns_ai_chatboo#getting-started).
 
+### AI on the phone
+
+| Module | For whom |
+| :--- | :--- |
+| [**Secretary**](https://github.com/patanegra-soft/pns_secretary) | People out of the office. A voice walkie for Odoo on the phone, served by Odoo as a web app: hold to talk, the AI answers out loud; a change waits for a person to accept it. Runs on the AI Engine. |
+| [**Billables**](https://github.com/patanegra-soft/pns_bills) | The accountant. Supplier tickets photographed with Secretary or dropped as a PDF: the AI reads them and one click makes the draft vendor bill. Installing it brings Secretary and Scans. |
+| [**Scans**](https://github.com/patanegra-soft/pns_scan) | Everyone who hands paper in. The register of each document: who, when, what was read and what came out of it. |
+
+```bash
+for r in pns_base pns_ai_mcp pns_secretary pns_scan pns_bills; do
+  git clone -b 20.0 --depth 1 https://github.com/patanegra-soft/$r
+done
+```
+
+Install **Billables** for the whole chain, or **Secretary** alone for the walkie. Details in its [Getting started](https://github.com/patanegra-soft/pns_secretary#getting-started).
+
 ### Tools
 
 | Module | What it does |
